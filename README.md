@@ -27,9 +27,8 @@ I built **Project JARVIS** with Electron and JavaScript. Its desktop dashboard b
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<img width="100%" src="hp-art/ch2.svg" alt="Language usage"><br>
-<a href="https://github.com/HiranyaPahasara?tab=repositories"><img width="100%" src="hp-art/languages.svg" alt="Language usage by code size"></a><br>
-<a href="https://hiranyapahasara.dev/#skills"><img width="100%" src="hp-art/mobile.svg" alt="Mobile stack — Dart and Flutter"></a>
+<img width="100%" src="hp-art/ch2.svg" alt="Technology usage"><br>
+<a href="https://hiranyapahasara.dev/#skills"><img width="100%" src="usage-v12.svg" alt="Sample usage bars for JavaScript, Python, Flutter, Dart, Java and HTML"></a>
 </td>
 <td width="50%" valign="top" align="center">
 <img width="100%" src="hp-art/ch3.svg" alt="Featured projects"><br>
