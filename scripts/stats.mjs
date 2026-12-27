@@ -41,30 +41,30 @@ if(days.length!==28)throw Error('Incomplete GitHub calendar')
 const ink='#131421',gold='#ffd12a',cream='#fff9ec',blue='#76e6ef',red='#f43830'
 const total=days.reduce((sum,d)=>sum+d.contributionCount,0)
 const max=Math.max(2,Math.ceil(Math.max(...days.map(d=>d.contributionCount))/2)*2)
-const points=days.map((d,i)=>[70+i*36.5,364-153*d.contributionCount/max])
+const points=days.map((d,i)=>[70+i*36.5,222-96*d.contributionCount/max])
 const line='M'+points.map(pt=>pt.join(' ')).join(' L')
 function text(x,y,str,sz=22,c=cream,anchor='start'){return `<text x="${x}" y="${y}" fill="${c}" font-size="${sz}" text-anchor="${anchor}">${str}</text>`}
-let svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430" font-family="Arial,sans-serif" font-weight="bold"><title>${demo?'Sample graph · ':''}Daily GitHub contributions over 28 days</title>
+let svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 260" width="1100" height="260" font-family="Arial,sans-serif" font-weight="bold"><title>${demo?'Sample graph · ':''}Daily GitHub contributions over 28 days</title>
 <defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#ffcf24" stop-opacity=".48"/><stop offset="1" stop-color="#ffcf24" stop-opacity=".04"/></linearGradient></defs>
 <style>@keyframes trace{0%{stroke-dashoffset:100}80%,100%{stroke-dashoffset:0}}@keyframes run{0%{stroke-dashoffset:0}80%,100%{stroke-dashoffset:-100}}
 .line{stroke-dasharray:100 100;animation:trace 5s linear infinite}.dot{stroke-dasharray:0 200;animation:run 5s linear infinite}
 @media(prefers-reduced-motion:reduce){.line,.dot{animation:none}.dot{display:none}}</style>
-<rect width="1100" height="430" rx="26" fill="${ink}"/>`
+<rect width="1100" height="260" rx="26" fill="${ink}"/>`
 const values=demo?['7','7','9']:data.values
 const labels=demo?['PUBLIC REPOS','FOLLOWERS','FOLLOWING']:['CONTRIBUTIONS / YEAR','ORIGINAL REPOS','STARS EARNED','FOLLOWERS']
 const span=1068/values.length
 values.forEach((v,i)=>{
  const x=16+i*span
- svg+=`<rect x="${x+5}" y="16" width="${span-10}" height="105" rx="17" fill="${[gold,blue,cream,'#ff8879'][i]}"/>`+text(x+span/2,73,v.toLocaleString('en-US'),48,ink,'middle')+text(x+span/2,104,labels[i],19,ink,'middle')
+ svg+=`<rect x="${x+5}" y="12" width="${span-10}" height="56" rx="12" fill="${[gold,blue,cream,'#ff8879'][i]}"/>`+text(x+span/2,38,v.toLocaleString('en-US'),27,ink,'middle')+text(x+span/2,58,labels[i],15,ink,'middle')
 })
-svg+=text(29,171,demo?'28 DAYS   /   SAMPLE GRAPH':'DAILY CONTRIBUTIONS',28,gold)+text(1060,171,demo?'PROFILE SNAPSHOT · 27 DEC 2026':total+' IN 28 DAYS',23,cream,'end')
-for(let i=0;i<=2;i++){let y=364-i*76.5;svg+=text(51,y+7,i*max/2,20,cream,'end')+`<path d="M70 ${y}H1056" stroke="#565662" stroke-width="2" stroke-dasharray="6 7"/>`}
-svg+=`<path d="${line}V364H70Z" fill="url(#fill)"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${line}" stroke="#94762f" stroke-width="5"/><path d="${line}" stroke="${gold}" stroke-width="7" class="line" pathLength="100"/>`
+svg+=text(29,101,demo?'28 DAYS   /   SAMPLE GRAPH':'DAILY CONTRIBUTIONS',20,gold)+text(1060,101,demo?'PROFILE SNAPSHOT · 27 DEC 2026':total+' IN 28 DAYS',17,cream,'end')
+for(let i=0;i<=2;i++){let y=222-i*48;svg+=text(51,y+7,i*max/2,16,cream,'end')+`<path d="M70 ${y}H1056" stroke="#565662" stroke-width="2" stroke-dasharray="6 7"/>`}
+svg+=`<path d="${line}V222H70Z" fill="url(#fill)"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${line}" stroke="#94762f" stroke-width="3"/><path d="${line}" stroke="${gold}" stroke-width="4" class="line" pathLength="100"/>`
 points.forEach(([x,y],i)=>{
- svg+=`<circle cx="${x}" cy="${y}" r="5" fill="${cream}" stroke="${ink}" stroke-width="2"><title>${days[i].contributionCount} contributions</title></circle>`
- if([0,7,14,21,27].includes(i))svg+=text(x,403,demo?'Day '+(i+1):new Date(days[i].date+'T00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}),22,cream,i===27?'end':i?'middle':'start')
+ svg+=`<circle cx="${x}" cy="${y}" r="4" fill="${cream}" stroke="${ink}" stroke-width="2"><title>${days[i].contributionCount} contributions</title></circle>`
+ if([0,7,14,21,27].includes(i))svg+=text(x,247,demo?'Day '+(i+1):new Date(days[i].date+'T00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}),16,cream,i===27?'end':i?'middle':'start')
 })
-svg+=`<path class="dot" d="${line}" pathLength="100" stroke="${blue}" stroke-width="18"/></g></svg>`
+svg+=`<path class="dot" d="${line}" pathLength="100" stroke="${blue}" stroke-width="12"/></g></svg>`
 await writeFile(file,svg)
 
 // Use the full language total as denominator, including omitted languages.
