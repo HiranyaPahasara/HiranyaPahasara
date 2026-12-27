@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1375" height="252" viewBox="0 0 1375 252">
+<svg xmlns="http://www.w3.org/2000/svg" width="1375" height="115" viewBox="0 0 1375 115">
 <title>Hiranya Pahasara • Developer profile</title>
 <defs>
 <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#fff" opacity=".14"/></pattern>
-<clipPath id="frame"><rect width="1375" height="252" rx="22"/></clipPath>
+<clipPath id="frame"><rect width="1375" height="115" rx="22"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
-<rect width="1375" height="252" fill="#141421"/>
-<path d="M1095 0H1375V252H1275Z" fill="url(#dots)"/>
+<rect width="1375" height="115" fill="#141421"/>
+<path d="M1095 0H1375V115H1275Z" fill="url(#dots)"/>
 <path d="M1280 0H1375V107Z" fill="#ffd12a"/>
 <path d="M1258 0H1270L1375 118V132Z" fill="#ef4344"/>
-<path d="M0 0H11V252H0Z" fill="#ffd12a"/>
+<path d="M0 0H11V115H0Z" fill="#ffd12a"/>
 <g font-family="Arial, sans-serif" fill="white">
-<g transform="translate(37 25) skewX(-10)"><rect width="193" height="40" rx="6" fill="#c52634"/><text x="96" y="29" font-size="24" font-weight="900" text-anchor="middle" letter-spacing="2">ABOUT ME</text></g>
-<text x="254" y="55" font-weight="700" font-size="28">Hiranya Pahasara</text>
-<text x="36" y="120" font-size="33">I’m a fourth-year IT student at Horizon Campus and a mobile app developer intern</text>
-<text x="36" y="169" font-size="33">at CeylonX. I build apps with Flutter and Kotlin. For JARVIS, I used Electron and</text>
-<text x="36" y="218" font-size="33">JavaScript to bring voice controls and live system stats to one desktop dashboard.</text>
-</g></g></svg>
+<g transform="translate(36 33) skewX(-10)"><rect width="153" height="48" rx="6" fill="#c52634"/><text x="76" y="33" font-size="23" font-weight="900" text-anchor="middle">ABOUT ME</text></g>
+<text x="213" y="48" font-size="27">I study IT at Horizon Campus and build mobile apps as an intern at CeylonX.</text>
+<text x="213" y="85" font-size="27">I use Flutter and Kotlin for mobile and built JARVIS with Electron and JavaScript.</text></g></g></svg>
