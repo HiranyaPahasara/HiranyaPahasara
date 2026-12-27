@@ -1,6 +1,6 @@
 <p align="center">
 <a name="hp-start"></a>
-<a href="https://hiranyapahasara.dev/"><img width="100%" src="hp-art/terminal.svg" alt="Hiranya Pahasara — Mobile app and web developer, UI/UX designer in Sri Lanka"></a>
+<a href="https://hiranyapahasara.dev/"><img width="100%" src="hp-art/slim-2/terminal.svg" alt="Hiranya Pahasara — Mobile app and web developer, UI/UX designer in Sri Lanka"></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-<img src="hp-art/intro.svg" width="100%" alt="I’m a fourth-year IT student at Horizon Campus and a mobile app developer intern at CeylonX. I build mobile apps with Flutter and Kotlin and built JARVIS with Electron and JavaScript.">
+<img src="hp-art/slim-2/intro.svg" width="100%" alt="I’m a fourth-year IT student at Horizon Campus and a mobile app developer intern at CeylonX. I build mobile apps with Flutter and Kotlin and built JARVIS with Electron and JavaScript.">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<a href="https://hiranyapahasara.dev/#skills"><img src="hp-art/keys.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, Node.js, Express, Python, Java, Kotlin, Android, Flutter, Dart, Firebase, Spring, MongoDB, MySQL, Docker, AWS, Git, GitHub, VS Code, Postman and Figma. Open my interactive skills keyboard."></a>
+<a href="https://hiranyapahasara.dev/#skills"><img src="hp-art/slim-2/keys.svg" width="100%" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, Node.js, Express, Python, Java, Kotlin, Android, Flutter, Dart, Firebase, Spring, MongoDB, MySQL, Docker, AWS, Git, GitHub, VS Code, Postman and Figma. Open my interactive skills keyboard."></a>
 </p>
 
 <p align="center">
@@ -36,14 +36,14 @@
 <tr>
 <td width="50%" valign="top" align="center">
 <img width="100%" src="hp-art/ch2.svg" alt="Technology usage"><br>
-<a href="https://hiranyapahasara.dev/#skills"><img width="100%" src="usage-v12.svg" alt="Sample usage bars for JavaScript, Python, Flutter, Dart, Java and HTML"></a>
+<a href="https://hiranyapahasara.dev/#skills"><img width="100%" src="hp-art/slim-2/usage-v12.svg" alt="Sample usage bars for JavaScript, Python, Flutter, Dart, Java and HTML"></a>
 </td>
 <td width="50%" valign="top" align="center">
 <img width="100%" src="hp-art/ch3.svg" alt="Featured projects"><br>
-<a href="https://hiranyapahasara.dev/#projects"><img src="hp-art/jarvis.svg" width="100%" alt="Project JARVIS — desktop assistant"></a><br>
-<a href="https://github.com/vikumkodikara/CeyGreen"><img src="hp-art/project1.svg" width="100%" alt="CeyGreen — smart greenhouse"></a><br>
-<a href="https://github.com/vikumkodikara/MicroServe"><img src="hp-art/project2.svg" width="100%" alt="MicroServe — local service booking"></a><br>
-<a href="https://hiranyapahasara.dev/"><img src="hp-art/project3.svg" width="100%" alt="Portfolio 2.0 — interactive comic"></a>
+<a href="https://hiranyapahasara.dev/#projects"><img src="hp-art/slim-2/jarvis.svg" width="100%" alt="Project JARVIS — desktop assistant"></a><br>
+<a href="https://github.com/vikumkodikara/CeyGreen"><img src="hp-art/slim-2/project1.svg" width="100%" alt="CeyGreen — smart greenhouse"></a><br>
+<a href="https://github.com/vikumkodikara/MicroServe"><img src="hp-art/slim-2/project2.svg" width="100%" alt="MicroServe — local service booking"></a><br>
+<a href="https://hiranyapahasara.dev/"><img src="hp-art/slim-2/project3.svg" width="100%" alt="Portfolio 2.0 — interactive comic"></a>
 </td>
 </tr>
 </table>

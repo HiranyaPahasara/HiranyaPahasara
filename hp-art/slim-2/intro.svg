@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1375" height="115" viewBox="0 0 1375 115">
+<title>Hiranya Pahasara • Developer profile</title>
+<defs>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#fff" opacity=".14"/></pattern>
+<clipPath id="frame"><rect width="1375" height="115" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1375" height="115" fill="#141421"/>
+<path d="M1095 0H1375V115H1275Z" fill="url(#dots)"/>
+<path d="M1280 0H1375V107Z" fill="#ffd12a"/>
+<path d="M1258 0H1270L1375 118V132Z" fill="#ef4344"/>
+<path d="M0 0H11V115H0Z" fill="#ffd12a"/>
+<g font-family="Arial, sans-serif" fill="white">
+<g transform="translate(36 33) skewX(-10)"><rect width="153" height="48" rx="6" fill="#c52634"/><text x="76" y="33" font-size="23" font-weight="900" text-anchor="middle">ABOUT ME</text></g>
+<text x="213" y="48" font-size="27">I study IT at Horizon Campus and build mobile apps as an intern at CeylonX.</text>
+<text x="213" y="85" font-size="27">I use Flutter and Kotlin for mobile and built JARVIS with Electron and JavaScript.</text></g></g></svg>
