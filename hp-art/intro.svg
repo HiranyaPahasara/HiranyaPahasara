@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="252" viewBox="0 0 1100 252">
+<title>Hiranya Pahasara • Developer profile</title>
+<defs>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#fff" opacity=".14"/></pattern>
+<clipPath id="frame"><rect width="1100" height="252" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1100" height="252" fill="#141421"/>
+<path d="M820 0H1100V252H1000Z" fill="url(#dots)"/>
+<path d="M1005 0H1100V107Z" fill="#ffd12a"/>
+<path d="M983 0H995L1100 118V132Z" fill="#ef4344"/>
+<path d="M0 0H11V252H0Z" fill="#ffd12a"/>
+<g font-family="Arial, sans-serif" fill="white">
+<g transform="translate(37 25) skewX(-10)"><rect width="193" height="40" rx="6" fill="#c52634"/><text x="96" y="29" font-size="24" font-weight="900" text-anchor="middle" letter-spacing="2">ABOUT ME</text></g>
+<text x="254" y="55" font-weight="700" font-size="28">Hiranya Pahasara</text>
+<text x="36" y="108" font-size="31">I’m a mobile app developer intern at CeylonX and a fourth-year</text>
+<text x="36" y="147" font-size="31">IT student at Horizon Campus. I build mobile apps with Flutter</text>
+<text x="36" y="186" font-size="31">and Kotlin. For JARVIS, I used Electron and JavaScript to add</text>
+<text x="36" y="225" font-size="31">voice controls and live system stats to a desktop dashboard.</text>
+</g></g></svg>

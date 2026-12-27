@@ -7,9 +7,7 @@
 <a href="https://www.linkedin.com/in/hiranya-pahasara/"><img width="31%" src="hp-art/linkedin.svg" alt="LinkedIn"></a>
 </p>
 
-I’m **Hiranya**, an IT undergraduate at **Horizon Campus** and a mobile app developer intern at **CeylonX**. I build apps and web experiences, including a portfolio you can flip through like a comic.
-
-I built **Project JARVIS** with Electron and JavaScript. Its desktop dashboard brings voice controls, weather and upcoming events together with CPU, memory and battery readings.
+<img src="hp-art/intro.svg" width="100%" alt="ABOUT ME Hiranya Pahasara I’m a mobile app developer intern at CeylonX and a fourth-year IT student at Horizon Campus. I build mobile apps with Flutter and Kotlin. For JARVIS, I used Electron and JavaScript to add voice controls and live system stats to a desktop dashboard.">
 
 <img src="hp-art/ch0.svg" width="100%" alt="My tech stack">
 
