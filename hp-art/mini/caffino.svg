@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="675" height="100" viewBox="0 0 675 100">
+<title>Caffino — Coffee ordering on AWS</title>
+<defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#131421" opacity=".11"/></pattern><clipPath id="c"><rect x="2.5" y="2.5" width="670" height="95" rx="17"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="675" height="100" fill="#fffaf0"/><rect width="675" height="100" fill="url(#dots)"/>
+<g stroke="#131421" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 0H117L92 100H0Z" fill="#ff9e42"/>
+<path d="M72 41Q100 37 80 60L68 63M19 77H79"/><path d="M23 36H74Q74 72 49 72T23 36" fill="#fff8dc"/><path d="M36 26Q41 22 36 15M51 26Q56 22 51 15M65 26Q70 22 65 15"/>
+<path d="M629 59L649 39M629 39H649V59"/>
+</g>
+<g fill="#131421" font-family="Arial, sans-serif" font-weight="bold"><text x="127" y="65" font-size="42" font-style="italic" letter-spacing="-2">CAFFINO</text><text x="604" y="59" text-anchor="end" font-size="23">Flutter · React · AWS</text></g></g>
+<rect x="2.5" y="2.5" width="670" height="95" rx="17" stroke="#131421" fill="none" stroke-width="5"/></svg>

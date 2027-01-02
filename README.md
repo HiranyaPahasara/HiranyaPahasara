@@ -42,6 +42,7 @@
 <a href="https://hiranyapahasara.dev/#skills"><img width="100%" src="hp-art/mini/usage-v12.svg" alt="Sample usage bars for JavaScript, Python, Flutter, Dart, Java and HTML"></a>
 </td>
 <td width="50%" valign="top" align="center">
+<a href="https://github.com/HiranyaPahasara/Caffino-AWS-Cloud-Project"><img src="hp-art/mini/caffino.svg" width="100%" alt="Caffino — coffee ordering with Flutter, React and AWS"></a><br>
 <a href="https://hiranyapahasara.dev/#projects"><img src="hp-art/mini/jarvis.svg" width="100%" alt="Project JARVIS — desktop assistant"></a><br>
 <a href="https://github.com/vikumkodikara/CeyGreen"><img src="hp-art/mini/project1.svg" width="100%" alt="CeyGreen — smart greenhouse"></a><br>
 <a href="https://github.com/vikumkodikara/MicroServe"><img src="hp-art/mini/project2.svg" width="100%" alt="MicroServe — local service booking"></a><br>
